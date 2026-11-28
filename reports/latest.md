@@ -1,4 +1,4 @@
-# Informe de trading — 2026-11-27
+# Informe de trading — 2026-11-28
 
 ## Estado de las fuentes
 
@@ -18,7 +18,7 @@
 | NVDA | 150.49 | 21.4% | positiva | 75% | 60% [50%–70%] (86) | 62% [52%–70%] (107) |
 | AMZN | 254.12 | 10.9% | positiva | 35% | 61% [50%–71%] (87) | 59% [49%–68%] (107) |
 | GOOGL | 274.96 | 0.7% | positiva | 39% | 57% [46%–67%] (86) | 60% [50%–69%] (107) |
-| BRK-B | 582.73 | 6.2% | positiva | 15% | 60% [50%–70%] (81) | 61% [51%–69%] (107) |
+| BRK-B | 580.79 | 6.2% | positiva | 15% | 60% [50%–70%] (81) | 61% [51%–69%] (107) |
 
 _Las probabilidades usan ventanas no solapadas; el intervalo es amplio a propósito. Si el IC condicional incluye la base, la tendencia no aporta información medible._
 
@@ -88,7 +88,7 @@ _Brier skill > 0 con IC que excluye 0 = el modelo supera a la tasa base. Si no, 
 | INTC | 36% | -37.0% / 3.9% / 60.4% | 104% |
 | NVDA | 34% | -26.9% / 13.2% / 75.8% | 75% |
 | AMD | 34% | -28.6% / 5.7% / 73.9% | 90% |
-| ORCL | 31% | -24.9% / 3.6% / 44.3% | 69% |
+| ORCL | 31% | -24.9% / 3.6% / 44.5% | 69% |
 | NOW | 31% | -22.6% / 5.5% / 34.6% | 77% |
 | QCOM | 30% | -21.6% / 1.5% / 37.0% | 60% |
 | TXN | 29% | -20.3% / 5.0% / 34.2% | 54% |
@@ -116,11 +116,11 @@ Ningún criterio de selección ha mostrado ventaja estadística fuera de muestra
 
 **Menor riesgo de caída >10% a 1 mes** — evidencia: _validado_
   - Mejor perfil según este criterio: BRK-B (6.9%), DUK (7.9%), SO (8.1%), LIN (8.7%), KO (8.8%)
-  - Peor perfil según este criterio: INTC (36.2%), NVDA (33.9%), AMD (33.8%), ORCL (30.9%), NOW (30.6%)
+  - Peor perfil según este criterio: INTC (36.2%), NVDA (33.9%), AMD (33.8%), ORCL (30.9%), NOW (30.7%)
 
 **Menor volatilidad de 63 ruedas** — evidencia: _validado_
   - Mejor perfil según este criterio: BRK-B (14.9%), DUK (16.6%), LIN (16.7%), SO (17.2%), KO (17.4%)
-  - Peor perfil según este criterio: INTC (103.6%), AMD (90.4%), NOW (77.2%), NVDA (75.4%), ORCL (69.0%)
+  - Peor perfil según este criterio: INTC (103.6%), AMD (90.4%), NOW (77.3%), NVDA (75.4%), ORCL (69.1%)
 
 **Mejor asimetría del rango a 1 mes (P90 / |P10|)** — evidencia: _no probado aquí_
   - Mejor perfil según este criterio: NVDA (2.81), AMD (2.59), AVGO (2.37), WMT (2.01), MSFT (1.90)
@@ -193,7 +193,7 @@ _Solo las compras oportunistas tienen respaldo académico (rutinarias ≈ 0)._
 
 ## Gestores (13F, último trimestre disponible)
 
-### Berkshire Hathaway — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Berkshire Hathaway — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $304.2B, 30 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -205,7 +205,7 @@ Valor total $304.2B, 30 posiciones.
 | BANK OF AMER CORP | 8.2% | -6% |
 | CHEVRON CORPORATION | 5.7% | = |
 
-### Pershing Square — trimestre 2026-03-31 (presentado 2026-05-15, 241 días) ⚠ **13F atrasado**
+### Pershing Square — trimestre 2026-03-31 (presentado 2026-05-15, 242 días) ⚠ **13F atrasado**
 Valor total $13.7B, 11 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -219,7 +219,7 @@ Valor total $13.7B, 11 posiciones.
 
 Cerradas: HILTON WORLDWIDE HLDGS INC
 
-### Appaloosa — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Appaloosa — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $7.6B, 24 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -233,7 +233,7 @@ Valor total $7.6B, 24 posiciones.
 
 Cerradas: ADVANCED MICRO DEVICES INC, BROADCOM INC, QUALCOMM INC
 
-### Third Point — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Third Point — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $4.5B, 38 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -247,7 +247,7 @@ Valor total $4.5B, 38 posiciones.
 
 Cerradas: WARNER BROS DISCOVERY INC, AMAZON COM INC, NORFOLK SOUTHN CORP
 
-### Baupost Group — trimestre 2026-09-30 (presentado 2026-11-13, 58 días)
+### Baupost Group — trimestre 2026-09-30 (presentado 2026-11-13, 59 días)
 Valor total $5.0B, 21 posiciones. _(valores declarados en miles; reescalados)_
 
 | Posición | Peso | Cambio acciones |
@@ -261,7 +261,7 @@ Valor total $5.0B, 21 posiciones. _(valores declarados en miles; reescalados)_
 
 Cerradas: TELEFLEX INCORPORATED, NORWEGIAN CRUISE LINE HLDGS, LIBERTY GLOBAL LTD
 
-### Duquesne Family Office — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Duquesne Family Office — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $4.1B, 60 posiciones. _(valores declarados en miles; reescalados)_
 
 | Posición | Peso | Cambio acciones |
@@ -275,7 +275,7 @@ Valor total $4.1B, 60 posiciones. _(valores declarados en miles; reescalados)_
 
 Cerradas: Alphabet Inc, United Airls Hldgs Inc, Sandisk Corp
 
-### Himalaya Capital — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Himalaya Capital — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $3.8B, 8 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -287,7 +287,7 @@ Valor total $3.8B, 8 posiciones.
 | EAST WEST BANCORP INC | 9.1% | = |
 | TENCENT MUSIC ENTERTAINM | 3.1% | +125% |
 
-### Trian Fund Management — trimestre 2026-09-30 (presentado 2026-11-16, 58 días)
+### Trian Fund Management — trimestre 2026-09-30 (presentado 2026-11-16, 59 días)
 Valor total $2.6B, 8 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -324,15 +324,15 @@ _*Años de historia necesarios para detectar con 80% de potencia un alfa de 3% a
 
 | Serie | Fecha | Valor | Δ 21 obs. |
 |---|---|---|---|
-| Tasa Treasury 10 años (%) | 2026-11-24 | 4.91 | -0.09 |
-| Tasa Treasury 2 años (%) | 2026-11-24 | 4.63 | -0.06 |
-| Pendiente curva 10a-2a (pp) | 2026-11-25 | 0.24 | -0.08 |
+| Tasa Treasury 10 años (%) | 2026-11-25 | 4.85 | -0.15 |
+| Tasa Treasury 2 años (%) | 2026-11-25 | 4.61 | -0.07 |
+| Pendiente curva 10a-2a (pp) | 2026-11-27 | 0.25 | -0.04 |
 | VIX | 2026-11-26 | 26.8 | +9.89 |
 | Spread high yield (pp) | 2026-11-26 | 3.77 | +0.63 |
 
 ## Seguimiento de predicciones
 
-Sin predicciones cerradas aún (72 abiertas). Cada predicción se evalúa a su vencimiento en `data/predictions.csv`.
+Sin predicciones cerradas aún (80 abiertas). Cada predicción se evalúa a su vencimiento en `data/predictions.csv`.
 
 ---
 _Herramienta de investigación, no asesoría financiera._
