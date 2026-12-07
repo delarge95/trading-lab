@@ -1,4 +1,4 @@
-# Informe de trading — 2026-12-05
+# Informe de trading — 2026-12-07
 
 ## Estado de las fuentes
 
@@ -11,14 +11,14 @@
 
 | Ticker | Precio | Mom. 12-1 | Tendencia | Vol 63d | P(sube) cond. [IC95%] (n) | P(sube) base [IC95%] (n) |
 |---|---|---|---|---|---|---|
-| SPY | 728.08 | 13.3% | positiva | 20% | 69% [59%–77%] (93) | 69% [60%–77%] (107) |
-| QQQ | 654.41 | 11.5% | positiva | 32% | 67% [57%–75%] (93) | 66% [57%–75%] (107) |
-| AAPL | 345.87 | 23.3% | positiva | 21% | 57% [46%–66%] (90) | 60% [50%–69%] (107) |
-| MSFT | 450.00 | 17.1% | positiva | 29% | 58% [48%–68%] (88) | 60% [50%–69%] (107) |
-| NVDA | 138.81 | 11.7% | positiva | 77% | 62% [52%–72%] (85) | 64% [55%–73%] (107) |
-| AMZN | 254.52 | 14.5% | positiva | 35% | 60% [50%–70%] (86) | 59% [49%–68%] (107) |
-| GOOGL | 285.39 | -9.4% | negativa | 42% | 68% [47%–84%] (22) | 60% [50%–69%] (107) |
-| BRK-B | 581.95 | 15.0% | positiva | 15% | 56% [45%–66%] (86) | 53% [44%–62%] (107) |
+| SPY | 721.14 | 8.3% | positiva | 20% | 69% [59%–78%] (94) | 68% [59%–76%] (107) |
+| QQQ | 644.16 | 4.4% | positiva | 32% | 67% [57%–75%] (93) | 64% [55%–73%] (107) |
+| AAPL | 349.46 | 22.9% | positiva | 21% | 58% [48%–68%] (91) | 62% [52%–70%] (107) |
+| MSFT | 458.57 | 12.2% | positiva | 29% | 66% [56%–75%] (89) | 64% [55%–73%] (107) |
+| NVDA | 130.87 | -0.7% | negativa | 77% | 70% [49%–84%] (23) | 63% [53%–71%] (107) |
+| AMZN | 255.26 | 13.6% | positiva | 35% | 67% [56%–76%] (84) | 62% [52%–70%] (107) |
+| GOOGL | 287.75 | -10.8% | negativa | 42% | 62% [43%–79%] (24) | 59% [49%–68%] (107) |
+| BRK-B | 576.28 | 13.7% | positiva | 15% | 56% [46%–66%] (87) | 57% [48%–66%] (107) |
 
 _Las probabilidades usan ventanas no solapadas; el intervalo es amplio a propósito. Si el IC condicional incluye la base, la tendencia no aporta información medible._
 
@@ -26,14 +26,14 @@ _Las probabilidades usan ventanas no solapadas; el intervalo es amplio a propós
 
 | Ticker | Períodos | Sharpe estrategia | Sharpe comprar y mantener | Exposición |
 |---|---|---|---|---|
-| SPY | 107 | 0.97 | 1.03 | 90% |
-| QQQ | 107 | 1.18 | 1.02 | 90% |
-| AAPL | 107 | 0.83 | 1.10 | 92% |
-| MSFT | 107 | 0.97 | 1.08 | 84% |
-| NVDA | 107 | 0.95 | 1.10 | 81% |
-| AMZN | 107 | 0.94 | 0.71 | 86% |
-| GOOGL | 107 | 0.78 | 0.87 | 86% |
-| BRK-B | 107 | 0.65 | 0.83 | 87% |
+| SPY | 107 | 0.84 | 0.88 | 93% |
+| QQQ | 107 | 0.98 | 0.91 | 91% |
+| AAPL | 107 | 0.66 | 1.02 | 93% |
+| MSFT | 107 | 0.85 | 1.01 | 84% |
+| NVDA | 107 | 0.88 | 1.03 | 83% |
+| AMZN | 107 | 0.85 | 0.70 | 88% |
+| GOOGL | 107 | 0.63 | 0.88 | 86% |
+| BRK-B | 107 | 0.57 | 0.78 | 88% |
 
 Control: con precios sin tendencia el Sharpe medio es 0.00 (error estándar 0.02, z=0.1, 200 series); |z|<2 indica que no hay anticipación en el código.
 
@@ -41,14 +41,14 @@ Control: con precios sin tendencia el Sharpe medio es 0.00 (error estándar 0.02
 
 | Ticker | Sharpe [IC95%] | PSR(>0) | DSR | Δ Sharpe vs comprar y mantener [IC95%] | p (Holm) | Walk-forward: Sharpe fuera de muestra vs B&H |
 |---|---|---|---|---|---|---|
-| SPY | 0.97 [0.20, 1.74] | 0.99 | 0.97 | -0.06 [-0.32, +0.26] | 1.00 | 1.48 vs 1.05 (Δ +0.42, p=0.07) |
-| QQQ | 1.18 [0.48, 1.88] | 1.00 | 1.00 | +0.16 [-0.21, +0.63] | 1.00 | 0.95 vs 0.80 (Δ +0.14, p=0.36) |
-| AAPL | 0.83 [0.17, 1.50] | 0.99 | 0.96 | -0.27 [-0.55, -0.03] | 1.00 | 0.73 vs 0.88 (Δ -0.15, p=0.76) |
-| MSFT | 0.97 [0.29, 1.65] | 1.00 | 0.98 | -0.11 [-0.46, +0.24] | 1.00 | 0.88 vs 0.77 (Δ +0.10, p=0.32) |
-| NVDA | 0.95 [0.30, 1.60] | 1.00 | 0.98 | -0.15 [-0.50, +0.17] | 1.00 | 1.06 vs 1.09 (Δ -0.03, p=0.60) |
-| AMZN | 0.94 [0.27, 1.61] | 1.00 | 0.98 | +0.23 [-0.24, +0.72] | 1.00 | 0.67 vs 0.44 (Δ +0.23, p=0.28) |
-| GOOGL | 0.78 [0.13, 1.43] | 0.99 | 0.95 | -0.09 [-0.41, +0.24] | 1.00 | 0.63 vs 0.85 (Δ -0.21, p=0.83) |
-| BRK-B | 0.65 [-0.01, 1.30] | 0.97 | 0.89 | -0.18 [-0.47, +0.09] | 1.00 | 0.95 vs 1.17 (Δ -0.22, p=0.96) |
+| SPY | 0.84 [0.05, 1.63] | 0.98 | 0.94 | -0.03 [-0.27, +0.27] | 1.00 | 0.63 vs 0.90 (Δ -0.27, p=0.85) |
+| QQQ | 0.98 [0.27, 1.69] | 1.00 | 0.98 | +0.07 [-0.22, +0.38] | 1.00 | 0.81 vs 0.75 (Δ +0.07, p=0.40) |
+| AAPL | 0.66 [-0.01, 1.33] | 0.97 | 0.91 | -0.35 [-0.64, -0.12] | 1.00 | 0.24 vs 0.81 (Δ -0.57, p=1.00) |
+| MSFT | 0.85 [0.18, 1.53] | 0.99 | 0.97 | -0.15 [-0.53, +0.24] | 1.00 | 0.52 vs 0.72 (Δ -0.21, p=0.76) |
+| NVDA | 0.88 [0.26, 1.50] | 1.00 | 0.98 | -0.14 [-0.43, +0.12] | 1.00 | 0.87 vs 1.03 (Δ -0.15, p=0.82) |
+| AMZN | 0.85 [0.21, 1.50] | 1.00 | 0.97 | +0.16 [-0.26, +0.60] | 1.00 | 0.61 vs 0.45 (Δ +0.16, p=0.34) |
+| GOOGL | 0.63 [-0.03, 1.29] | 0.97 | 0.89 | -0.26 [-0.61, +0.08] | 1.00 | 0.86 vs 0.87 (Δ -0.01, p=0.53) |
+| BRK-B | 0.57 [-0.11, 1.25] | 0.95 | 0.85 | -0.21 [-0.56, +0.09] | 1.00 | 0.95 vs 1.04 (Δ -0.09, p=0.69) |
 
 **Veredicto:** Ningún ticker muestra que la estrategia supere a comprar y mantener (Holm, α=0.05, 8 pruebas). Significativamente peor que comprar y mantener: AAPL.
 
@@ -56,54 +56,54 @@ _Sharpe sobre retorno total (sin tasa libre), períodos mensuales no solapados, 
 
 ## Hoy en una pantalla
 
-- **Régimen de mercado:** 🟡 **amarillo** (puntaje 4/10). Volatilidad EWMA anualizada del benchmark: rojo; VIX: verde; Caída desde el máximo de 52 semanas: amarillo; Distancia a la media de 200 ruedas: amarillo; Spread high yield (pp): verde.
-  - Prueba histórica de la regla de exposición: Regla de exposición (100% verde, 50% amarillo, 25% rojo; costo 0.05%) vs comprar y mantener sobre 119 períodos no solapados de 21 ruedas: Sharpe 0.94 vs 0.98; diferencia -0.03 (IC95% -0.33 a +0.26, p=0.63). NO mejora el Sharpe de forma significativa: solo reduce el drawdown (máximo drawdown -16% vs -34%) a costa de menor retorno anualizado (11.2% vs 14.5%).
-- **Eventos de riesgo en los próximos 7 días:** Decisión de política monetaria de la Fed (FOMC) con proyecciones económicas (2026-12-09); Resultados trimestrales de ADBE (trimestre Nov/2026), después del cierre (2026-12-09, ADBE); Resultados trimestrales de AVGO (trimestre Oct/2026), después del cierre (2026-12-09, AVGO); Resultados trimestrales de COST (trimestre Nov/2026), después del cierre (2026-12-10, COST).
+- **Régimen de mercado:** 🟡 **amarillo** (puntaje 4/10). Volatilidad EWMA anualizada del benchmark: amarillo; VIX: amarillo; Caída desde el máximo de 52 semanas: amarillo; Distancia a la media de 200 ruedas: amarillo; Spread high yield (pp): verde.
+  - Prueba histórica de la regla de exposición: Regla de exposición (100% verde, 50% amarillo, 25% rojo; costo 0.05%) vs comprar y mantener sobre 119 períodos no solapados de 21 ruedas: Sharpe 0.93 vs 0.90; diferencia +0.03 (IC95% -0.27 a +0.32, p=0.46). NO mejora el Sharpe de forma significativa: solo reduce el drawdown (máximo drawdown -16% vs -34%) a costa de menor retorno anualizado (11.1% vs 14.4%).
+- **Eventos de riesgo en los próximos 7 días:** Decisión de política monetaria de la Fed (FOMC) con proyecciones económicas (2026-12-09); Resultados trimestrales de ADBE (trimestre Nov/2026), después del cierre (2026-12-09, ADBE); Resultados trimestrales de AVGO (trimestre Oct/2026), después del cierre (2026-12-09, AVGO); Resultados trimestrales de COST (trimestre Nov/2026), después del cierre (2026-12-10, COST); Resultados trimestrales de ORCL (trimestre Nov/2026), después del cierre (2026-12-14, ORCL).
 - **Alertas:** 0 altas, 0 medias, 10 informativas.
 - **Qué dicen los datos:** Ningún criterio de selección ha mostrado ventaja estadística fuera de muestra; lo validado es el riesgo (rangos y caídas). Las listas ordenan por criterio y no son una recomendación.
 - **Cartera y diario:** en el panel puedes cargar tu cartera y tus reglas de riesgo y ver cuáles posiciones las exceden, y llevar el diario de decisiones: https://delarge95.github.io/trading-lab/
 
 ## Predicciones por probabilidad (S&P 100)
 
-Panel interactivo: https://delarge95.github.io/trading-lab/ · 101 acciones · datos al 2026-12-04.
+Panel interactivo: https://delarge95.github.io/trading-lab/ · 101 acciones · datos al 2026-12-07.
 
 ### ¿Hay ventaja estadística? (validación fuera de muestra, walk-forward con purga)
 
 | Objetivo | Tasa base | Brier skill [IC95%] | AUC | IC de rango [IC95%] | Veredicto |
 |---|---|---|---|---|---|
-| Sube en 1 semana | 54% | +0.14% [-0.15, +0.47] | 0.504 | -0.010 [-0.031, +0.011] | Sin ventaja demostrada: usar la tasa base como referencia |
-| Sube en 1 mes | 56% | +0.59% [-0.47, +1.56] | 0.489 | -0.030 [-0.076, +0.017] | Sin ventaja demostrada: usar la tasa base como referencia |
-| Sube en 3 meses | 60% | +1.21% [-1.16, +3.54] | 0.481 | -0.053 [-0.120, +0.012] | Sin ventaja demostrada: usar la tasa base como referencia |
-| Supera a SPY en 1 mes | 48% | +0.31% [-0.08, +0.68] | 0.507 | +0.004 [-0.032, +0.037] | Sin ventaja demostrada: usar la tasa base como referencia |
+| Sube en 1 semana | 54% | +0.16% [-0.11, +0.46] | 0.488 | -0.022 [-0.044, +0.002] | Sin ventaja demostrada: usar la tasa base como referencia |
+| Sube en 1 mes | 56% | +0.62% [-0.42, +1.60] | 0.473 | -0.030 [-0.075, +0.016] | Sin ventaja demostrada: usar la tasa base como referencia |
+| Sube en 3 meses | 60% | +1.27% [-1.26, +3.73] | 0.476 | -0.066 [-0.131, -0.001] | Sin ventaja demostrada: usar la tasa base como referencia |
+| Supera a SPY en 1 mes | 49% | +0.29% [-0.08, +0.64] | 0.506 | -0.004 [-0.037, +0.029] | Sin ventaja demostrada: usar la tasa base como referencia |
 
 _Brier skill > 0 con IC que excluye 0 = el modelo supera a la tasa base. Si no, la probabilidad calibrada se reduce a la tasa base (que además está inflada por sesgo de supervivencia: el universo son los miembros actuales del índice)._
 
 ### Rangos de retorno y riesgo de caída (lo que sí se puede estimar)
 
-- 21 ruedas: el rango P10–P90 cubrió 78.8% de los casos reales (IC95% 76.5–81.0%, objetivo 80%)
-- 63 ruedas: el rango P10–P90 cubrió 77.7% de los casos reales (IC95% 73.3–81.4%, objetivo 80%)
+- 21 ruedas: el rango P10–P90 cubrió 78.3% de los casos reales (IC95% 76.0–80.6%, objetivo 80%)
+- 63 ruedas: el rango P10–P90 cubrió 77.8% de los casos reales (IC95% 73.4–81.5%, objetivo 80%)
 
 | Mayor riesgo de caída >10% a 1 mes | Prob. | Rango 1m (P10 / P50 / P90) | Vol. 63d |
 |---|---|---|---|
-| INTC | 35% | -34.8% / 3.5% / 54.8% | 105% |
-| AMD | 33% | -27.8% / 5.3% / 70.6% | 94% |
-| NVDA | 32% | -25.1% / 11.7% / 65.4% | 77% |
-| ORCL | 31% | -24.7% / 3.5% / 43.9% | 69% |
-| QCOM | 30% | -20.3% / 1.4% / 34.1% | 61% |
-| NOW | 29% | -20.4% / 4.9% / 30.3% | 75% |
-| TXN | 28% | -19.0% / 4.5% / 31.4% | 56% |
-| AVGO | 28% | -16.1% / 6.3% / 38.1% | 60% |
+| INTC | 35% | -34.4% / 3.5% / 53.8% | 104% |
+| AMD | 33% | -27.4% / 5.2% / 69.4% | 94% |
+| NVDA | 32% | -24.9% / 11.6% / 64.4% | 77% |
+| ORCL | 30% | -24.3% / 3.5% / 42.8% | 69% |
+| QCOM | 29% | -20.2% / 1.4% / 33.9% | 61% |
+| TSLA | 29% | -22.2% / 2.3% / 42.4% | 55% |
+| NOW | 28% | -19.9% / 4.7% / 29.3% | 75% |
+| TXN | 28% | -18.7% / 4.4% / 30.7% | 56% |
 
 ### Laboratorio de reglas de selección (backtest histórico vs igual ponderado)
 
 | Regla | Sharpe [IC95%] | Exceso anual vs EW | p (Holm) | DSR | Máx. drawdown |
 |---|---|---|---|---|---|
-| Momentum 12-1 (mayor retorno de 12 a 1 meses) | 1.21 [0.58, 1.85] | +6.8% | 1.00 | 1.00 | -21% |
-| Baja volatilidad (menor volatilidad de 63 ruedas) | 1.13 [0.50, 1.76] | -3.7% | 1.00 | 1.00 | -14% |
-| Reversión 1 mes (peor retorno de 21 ruedas) | 1.13 [0.47, 1.78] | +7.9% | 1.00 | 1.00 | -28% |
-| Cerca del máximo (menor distancia al máximo de 252 ruedas) | 0.81 [0.19, 1.42] | -4.6% | 1.00 | 0.98 | -28% |
+| Momentum 12-1 (mayor retorno de 12 a 1 meses) | 1.15 [0.44, 1.85] | +7.3% | 1.00 | 0.99 | -23% |
+| Baja volatilidad (menor volatilidad de 63 ruedas) | 1.05 [0.31, 1.79] | -3.7% | 1.00 | 0.98 | -18% |
+| Reversión 1 mes (peor retorno de 21 ruedas) | 1.11 [0.30, 1.92] | +6.6% | 1.00 | 0.98 | -32% |
+| Cerca del máximo (menor distancia al máximo de 252 ruedas) | 0.60 [-0.09, 1.29] | -7.2% | 1.00 | 0.82 | -24% |
 
-**Veredicto:** Ninguna de las 4 reglas supera al igual ponderado del universo con significancia estadística (Holm, alfa 5%). La mejor diferencia de Sharpe es +0.01 (mom12_1, p Holm 1.00); la diferencia no se distingue del azar.
+**Veredicto:** Ninguna de las 4 reglas supera al igual ponderado del universo con significancia estadística (Holm, alfa 5%). La mejor diferencia de Sharpe es +0.10 (mom12_1, p Holm 1.00); la diferencia no se distingue del azar.
 
 - _Sesgo de supervivencia: el universo son los miembros ACTUALES del S&P 100, lo que infla todos los retornos históricos (también los del EW y los de las reglas); las diferencias entre reglas y EW están menos sesgadas, pero no libres de sesgo._
 - _Sin impuestos ni deslizamiento más allá del costo fijo por rotación; el EW y SPY se muestran sin costo (sesgo conservador contra las reglas)._
@@ -115,23 +115,23 @@ _Brier skill > 0 con IC que excluye 0 = el modelo supera a la tasa base. Si no, 
 Ningún criterio de selección ha mostrado ventaja estadística fuera de muestra; lo validado es el riesgo (rangos y caídas). Las listas ordenan por criterio y no son una recomendación.
 
 **Menor riesgo de caída >10% a 1 mes** — evidencia: _validado_
-  - Mejor perfil según este criterio: BRK-B (6.5%), DUK (7.2%), LIN (7.9%), SO (7.9%), PG (8.0%)
-  - Peor perfil según este criterio: INTC (35.1%), AMD (33.3%), NVDA (32.4%), ORCL (30.7%), QCOM (29.6%)
+  - Mejor perfil según este criterio: BRK-B (6.2%), DUK (6.4%), SO (7.2%), PG (7.3%), LIN (7.6%)
+  - Peor perfil según este criterio: INTC (34.7%), AMD (32.9%), NVDA (32.1%), ORCL (30.1%), QCOM (29.3%)
 
 **Menor volatilidad de 63 ruedas** — evidencia: _validado_
-  - Mejor perfil según este criterio: BRK-B (15.2%), DUK (16.6%), LIN (16.8%), SO (17.6%), KO (17.7%)
-  - Peor perfil según este criterio: INTC (105.4%), AMD (93.9%), NVDA (76.7%), NOW (75.4%), ORCL (69.5%)
+  - Mejor perfil según este criterio: BRK-B (15.3%), DUK (16.5%), LIN (16.6%), SO (17.5%), KO (17.8%)
+  - Peor perfil según este criterio: INTC (104.0%), AMD (93.6%), NVDA (77.3%), NOW (74.9%), ORCL (69.3%)
 
 **Mejor asimetría del rango a 1 mes (P90 / |P10|)** — evidencia: _no probado aquí_
-  - Mejor perfil según este criterio: NVDA (2.61), AMD (2.55), AVGO (2.37), WMT (2.01), MSFT (1.88)
-  - Peor perfil según este criterio: UPS (0.92), NKE (1.01), CVS (1.01), VZ (1.03), CMCSA (1.05)
+  - Mejor perfil según este criterio: NVDA (2.58), AMD (2.53), AVGO (2.36), WMT (2.01), TSLA (1.91)
+  - Peor perfil según este criterio: UPS (0.92), NKE (1.01), CVS (1.01), VZ (1.03), PYPL (1.05)
 
 **Mayor probabilidad calibrada de subir a 1 mes** — evidencia: _sin ventaja demostrada_
   - Si no hay ventaja estadística, todas las probabilidades se reducen a la tasa base. Sin dispersión entre acciones: no se muestra un orden porque sería ruido.
 
 **Mayor momentum 12-1** — evidencia: _sin ventaja demostrada_
-  - Mejor perfil según este criterio: AMD (124.6%), TGT (84.3%), TXN (74.3%), FDX (53.7%), COP (52.4%)
-  - Peor perfil según este criterio: INTU (-44.2%), CHTR (-39.9%), ORCL (-39.6%), NKE (-36.7%), NFLX (-36.1%)
+  - Mejor perfil según este criterio: AMD (87.2%), TGT (77.2%), TXN (57.8%), MRK (49.9%), COP (48.7%)
+  - Peor perfil según este criterio: INTU (-45.7%), ORCL (-45.6%), NOW (-39.0%), NKE (-38.2%), CHTR (-37.1%)
 
 **Mayor margen operativo (TTM)** — evidencia: _sin ventaja demostrada_
   - Mejor perfil según este criterio: NVDA (65.2%), V (61.2%), MA (58.6%), AVGO (48.0%), MSFT (47.1%)
@@ -150,10 +150,10 @@ Ningún criterio de selección ha mostrado ventaja estadística fuera de muestra
 
 **Selecciones de las reglas hoy** (con su historial frente al igual ponderado):
 
-- Momentum 12-1 (mayor retorno de 12 a 1 meses) [sin ventaja demostrada, exceso anual histórico +6.8%]: AMD, TGT, TXN, FDX, COP, MRK, CVX, XOM, PM, GILD
-- Baja volatilidad (menor volatilidad de 63 ruedas) [sin ventaja demostrada, exceso anual histórico -3.7%]: BRK-B, DUK, LIN, SO, KO, SPG, COST, NEE, PG, PFE
-- Reversión 1 mes (peor retorno de 21 ruedas) [sin ventaja demostrada, exceso anual histórico +7.9%]: NVDA, INTU, NOW, ORCL, CRM, MSFT, COF, NKE, NFLX, ISRG
-- Cerca del máximo (menor distancia al máximo de 252 ruedas) [sin ventaja demostrada, exceso anual histórico -4.6%]: AMGN, COST, DUK, MO, PG, TGT, UPS, MMM, SBUX, MA
+- Momentum 12-1 (mayor retorno de 12 a 1 meses) [sin ventaja demostrada, exceso anual histórico +7.3%]: AMD, TGT, TXN, MRK, COP, FDX, XOM, CVX, MO, PM
+- Baja volatilidad (menor volatilidad de 63 ruedas) [sin ventaja demostrada, exceso anual histórico -3.7%]: BRK-B, DUK, LIN, SO, KO, SPG, COST, PFE, PG, NEE
+- Reversión 1 mes (peor retorno de 21 ruedas) [sin ventaja demostrada, exceso anual histórico +6.6%]: NVDA, INTU, CRM, NOW, ORCL, MSFT, ADBE, NKE, COF, BKNG
+- Cerca del máximo (menor distancia al máximo de 252 ruedas) [sin ventaja demostrada, exceso anual histórico -7.2%]: DIS, MA, PG, TGT, DUK, MO, V, SBUX, COST, AMGN
 
 ### Libro de picks hacia adelante (simulado, sin dinero real)
 
@@ -166,7 +166,7 @@ Ningún criterio de selección ha mostrado ventaja estadística fuera de muestra
 
 ### Alertas
 
-- **[info]** Mayor riesgo de caída >10% a 21 ruedas: INTC, AMD, NVDA — Probabilidad calibrada de caída mayor a 10% a 21 ruedas (y P(sube) a 21 ruedas entre paréntesis): INTC 35.1% (P(sube) 56%); AMD 33.3% (P(sube) 56%); NVDA 32.4% (P(sube) 56%).
+- **[info]** Mayor riesgo de caída >10% a 21 ruedas: INTC, AMD, NVDA — Probabilidad calibrada de caída mayor a 10% a 21 ruedas (y P(sube) a 21 ruedas entre paréntesis): INTC 34.7% (P(sube) 56.2%); AMD 32.9% (P(sube) 56.2%); NVDA 32.1% (P(sube) 56.2%).
 - **[info]** AMZN: en el top de 4 gestores — AMAZON COM INC aparece en el top 10 de Pershing Square, Appaloosa, Baupost Group y Duquesne Family Office (peso medio 13.8%).
 - **[info]** FERG: posición nueva en el top de 1 gestor (13F al 2026-09-30) — Trian Fund Management abrió FERGUSON ENTERPRISES INC en su top 10 en el trimestre al 2026-09-30. Los datos del 13F tienen hasta ~45 días de retraso.
 - **[info]** GOOG: en el top de 5 gestores — ALPHABET INC aparece en el top 10 de Berkshire Hathaway, Pershing Square, Appaloosa, Baupost Group y Himalaya Capital (peso medio 7.3%).
@@ -193,7 +193,7 @@ _Solo las compras oportunistas tienen respaldo académico (rutinarias ≈ 0)._
 
 ## Gestores (13F, último trimestre disponible)
 
-### Berkshire Hathaway — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Berkshire Hathaway — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $304.2B, 30 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -205,7 +205,7 @@ Valor total $304.2B, 30 posiciones.
 | BANK OF AMER CORP | 8.2% | -6% |
 | CHEVRON CORPORATION | 5.7% | = |
 
-### Pershing Square — trimestre 2026-03-31 (presentado 2026-05-15, 249 días) ⚠ **13F atrasado**
+### Pershing Square — trimestre 2026-03-31 (presentado 2026-05-15, 251 días) ⚠ **13F atrasado**
 Valor total $13.7B, 11 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -219,7 +219,7 @@ Valor total $13.7B, 11 posiciones.
 
 Cerradas: HILTON WORLDWIDE HLDGS INC
 
-### Appaloosa — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Appaloosa — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $7.6B, 24 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -233,7 +233,7 @@ Valor total $7.6B, 24 posiciones.
 
 Cerradas: ADVANCED MICRO DEVICES INC, BROADCOM INC, QUALCOMM INC
 
-### Third Point — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Third Point — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $4.5B, 38 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -247,7 +247,7 @@ Valor total $4.5B, 38 posiciones.
 
 Cerradas: WARNER BROS DISCOVERY INC, AMAZON COM INC, NORFOLK SOUTHN CORP
 
-### Baupost Group — trimestre 2026-09-30 (presentado 2026-11-13, 66 días)
+### Baupost Group — trimestre 2026-09-30 (presentado 2026-11-13, 68 días)
 Valor total $5.0B, 21 posiciones. _(valores declarados en miles; reescalados)_
 
 | Posición | Peso | Cambio acciones |
@@ -261,7 +261,7 @@ Valor total $5.0B, 21 posiciones. _(valores declarados en miles; reescalados)_
 
 Cerradas: TELEFLEX INCORPORATED, NORWEGIAN CRUISE LINE HLDGS, LIBERTY GLOBAL LTD
 
-### Duquesne Family Office — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Duquesne Family Office — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $4.1B, 60 posiciones. _(valores declarados en miles; reescalados)_
 
 | Posición | Peso | Cambio acciones |
@@ -275,7 +275,7 @@ Valor total $4.1B, 60 posiciones. _(valores declarados en miles; reescalados)_
 
 Cerradas: Alphabet Inc, United Airls Hldgs Inc, Sandisk Corp
 
-### Himalaya Capital — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Himalaya Capital — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $3.8B, 8 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -287,7 +287,7 @@ Valor total $3.8B, 8 posiciones.
 | EAST WEST BANCORP INC | 9.1% | = |
 | TENCENT MUSIC ENTERTAINM | 3.1% | +125% |
 
-### Trian Fund Management — trimestre 2026-09-30 (presentado 2026-11-16, 66 días)
+### Trian Fund Management — trimestre 2026-09-30 (presentado 2026-11-16, 68 días)
 Valor total $2.6B, 8 posiciones.
 
 | Posición | Peso | Cambio acciones |
@@ -303,7 +303,7 @@ Cerradas: Janus Henderson Group plc, Ferguson Plc New
 
 ## Track record de gestores (replicar su 13F desde la fecha de presentación)
 
-_Calculado la semana 2026-W49; top 15 posiciones por valor; compra al primer cierre posterior a la presentación y mantiene hasta la siguiente. Referencia: SPY._
+_Calculado la semana 2026-W50; top 15 posiciones por valor; compra al primer cierre posterior a la presentación y mantiene hasta la siguiente. Referencia: SPY._
 
 | Gestor | Trimestres | Cobertura | CAGR replicado | CAGR SPY | Exceso anual | IR | Aciertos | IC95% exceso/trim. | p (Holm) | Años necesarios* |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -324,15 +324,15 @@ _*Años de historia necesarios para detectar con 80% de potencia un alfa de 3% a
 
 | Serie | Fecha | Valor | Δ 21 obs. |
 |---|---|---|---|
-| Tasa Treasury 10 años (%) | 2026-12-03 | 5.08 | +0.17 |
-| Tasa Treasury 2 años (%) | 2026-12-03 | 4.86 | +0.27 |
+| Tasa Treasury 10 años (%) | 2026-12-04 | 5.01 | +0.06 |
+| Tasa Treasury 2 años (%) | 2026-12-04 | 4.79 | +0.18 |
 | Pendiente curva 10a-2a (pp) | 2026-12-04 | 0.22 | -0.12 |
-| VIX | 2026-12-03 | 18.46 | +1.85 |
-| Spread high yield (pp) | 2026-12-03 | 3.48 | +0.16 |
+| VIX | 2026-12-04 | 21.67 | -6.51 |
+| Spread high yield (pp) | 2026-12-04 | 3.55 | +0.07 |
 
 ## Seguimiento de predicciones
 
-Sin predicciones cerradas aún (120 abiertas). Cada predicción se evalúa a su vencimiento en `data/predictions.csv`.
+Sin predicciones cerradas aún (128 abiertas). Cada predicción se evalúa a su vencimiento en `data/predictions.csv`.
 
 ---
 _Herramienta de investigación, no asesoría financiera._
